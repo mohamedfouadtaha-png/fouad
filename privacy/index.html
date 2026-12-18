@@ -22,7 +22,7 @@ code { background:rgba(127,127,127,.15); padding:1px 6px; border-radius:6px; }
 <main>
 <section lang="en" dir="ltr">
 <h1>Passwordy – Privacy Policy</h1>
-<p class="muted">Last updated: 22 November 2026</p>
+<p class="muted">Last updated: 18 December 2026</p>
 <p>Passwordy is an offline password manager. It is built so that we <strong>cannot</strong> see your data.</p>
 <h2>What we collect</h2>
 <p><strong>Nothing.</strong> Passwordy has no servers, no accounts, no analytics, no advertising and no crash reporting. On Android the app does not even request internet access, so the operating system blocks every network connection.</p>
@@ -30,6 +30,8 @@ code { background:rgba(127,127,127,.15); padding:1px 6px; border-radius:6px; }
 <p>Everything you save (logins, notes, cards, 2FA keys) is stored <strong>only on your device</strong>, encrypted with a key derived from your master password (Argon2id + XChaCha20-Poly1305). Your master password is never stored. The vault is excluded from iCloud and Google cloud backups.</p>
 <h2>Face ID / fingerprint</h2>
 <p>If you turn on biometric unlock, your device&#x27;s secure hardware (iOS Keychain / Android Keystore) keeps the vault key and releases it only after a successful match. Passwordy never receives your face or fingerprint data.</p>
+<h2>AutoFill</h2>
+<p>If you turn on AutoFill, Passwordy fills and saves logins in other apps and websites through your device&#x27;s built-in AutoFill system, entirely on the device. You unlock Passwordy each time before anything is filled. On iPhone, the website addresses and usernames of your logins (never passwords) are given to iOS so it can suggest them; you can turn this off at any time in Settings. Nothing is sent over the internet.</p>
 <h2>Export and import</h2>
 <p>When you export, Passwordy creates an encrypted <code>.passwordy</code> file protected by a password you choose, and hands it to the share sheet. Where that file goes (email, AirDrop, Files…) is your choice and is handled by those apps, not by Passwordy. CSV files you import from other apps are read once and not kept.</p>
 <h2>Deleting your data</h2>
@@ -43,22 +45,24 @@ code { background:rgba(127,127,127,.15); padding:1px 6px; border-radius:6px; }
 </section>
 <section lang="ar" dir="rtl">
 <h1>باسوردى – سياسة الخصوصية</h1>
-<p class="muted">آخر تحديث: 22 نوفمبر 2026</p>
-<p>باسوردى مدير كلمات سر بيشتغل من غير إنترنت، ومعمول بطريقة تخلّينا <strong>مش قادرين</strong> نشوف بياناتك.</p>
-<h2>إيه اللي بنجمعه</h2>
-<p><strong>ولا حاجة.</strong> باسوردى مالوش سيرفرات ولا حسابات، ومفيهوش تحليلات ولا إعلانات ولا تقارير أعطال. على أندرويد التطبيق مش بيطلب صلاحية الإنترنت أصلاً، فالنظام نفسه بيمنع أي اتصال.</p>
-<h2>بياناتك بتتخزن فين</h2>
-<p>كل اللي بتحفظه (الحسابات والملاحظات والكروت ومفاتيح الـ 2FA) بيتخزن <strong>على جهازك بس</strong>، ومتشفّر بمفتاح متولّد من كلمة السر الرئيسية (Argon2id + XChaCha20-Poly1305). كلمة السر الرئيسية نفسها مش بتتخزن خالص. والخزنة مش بتتعمل لها backup على iCloud ولا على Google.</p>
-<h2>الوش والبصمة</h2>
-<p>لو شغّلت الفتح بالوش أو البصمة، مفتاح الخزنة بيتحفظ في الجزء الآمن جوه الجهاز (Keychain في iOS وKeystore في أندرويد)، ومش بيطلع غير بعد ما الوش أو البصمة يتطابقوا. باسوردى عمره ما بيوصله أي بيانات عن وشك أو بصمتك.</p>
+<p class="muted">آخر تحديث: 18 ديسمبر 2026</p>
+<p>باسوردى مدير لكلمات المرور يعمل دون اتصال بالإنترنت، وقد صُمّم بحيث <strong>لا نستطيع</strong> الاطلاع على بياناتك.</p>
+<h2>ما البيانات التي نجمعها</h2>
+<p><strong>لا شيء.</strong> لا يملك باسوردى خوادم ولا حسابات، ولا يتضمن أدوات تحليل ولا إعلانات ولا تقارير أعطال. وعلى أندرويد لا يطلب التطبيق إذن الوصول إلى الإنترنت أصلًا، فيمنع النظام أي اتصال بالشبكة.</p>
+<h2>أين تُخزَّن بياناتك</h2>
+<p>يُخزَّن كل ما تحفظه (الحسابات والملاحظات والبطاقات ومفاتيح 2FA) <strong>على جهازك فقط</strong>، مشفّرًا بمفتاح مشتق من كلمة المرور الرئيسية (Argon2id + XChaCha20-Poly1305). ولا تُخزَّن كلمة المرور الرئيسية إطلاقًا. كما تُستثنى الخزنة من النسخ الاحتياطي على iCloud وGoogle.</p>
+<h2>الوجه والبصمة</h2>
+<p>إذا فعّلت الفتح بالوجه أو البصمة، يحتفظ الجزء الآمن من جهازك (Keychain في iOS وKeystore في أندرويد) بمفتاح الخزنة، ولا يُتيحه إلا بعد التحقق من هويتك بنجاح. ولا يتلقى باسوردى أي بيانات عن وجهك أو بصمتك.</p>
+<h2>الملء التلقائي</h2>
+<p>إذا فعّلت الملء التلقائي، يملأ باسوردى بيانات الدخول ويحفظها في التطبيقات والمواقع الأخرى عبر نظام الملء التلقائي المدمج في جهازك، وكل ذلك داخل الجهاز. ويلزمك فتح باسوردى في كل مرة قبل ملء أي بيانات. وعلى iPhone تُعطى عناوين المواقع وأسماء المستخدمين (لا كلمات المرور أبدًا) لنظام iOS كي يقترحها عليك، ويمكنك إيقاف ذلك في أي وقت من الإعدادات. ولا يُرسَل أي شيء عبر الإنترنت.</p>
 <h2>التصدير والاستيراد</h2>
-<p>لما بتعمل تصدير، باسوردى بيعمل ملف <code>.passwordy</code> متشفّر بكلمة سر إنت بتختارها، ويسلّمه لشاشة المشاركة. الملف بيروح فين (إيميل أو AirDrop أو الملفات…) ده اختيارك، والتطبيقات دي هي اللي بتتعامل معاه مش باسوردى. وملفات الـ CSV اللي بتستوردها من تطبيقات تانية بتتقري مرة واحدة ومش بتتحفظ.</p>
-<h2>مسح بياناتك</h2>
-<p>من <strong>الإعدادات ← مسح كل البيانات</strong>، أو امسح التطبيق من الجهاز. وبما إن مفيش أي نسخة في أي مكان تاني، كده كل حاجة بتتمسح.</p>
+<p>عند التصدير ينشئ باسوردى ملف ‎<code>.passwordy</code> مشفّرًا بكلمة مرور تختارها، ثم يسلّمه إلى نافذة المشاركة. أنت من يختار وجهة الملف (البريد الإلكتروني أو AirDrop أو الملفات…)، وتتولّى تلك التطبيقات إرساله لا باسوردى. أما ملفات CSV التي تستوردها من تطبيقات أخرى فتُقرأ مرة واحدة ولا تُحفظ.</p>
+<h2>حذف بياناتك</h2>
+<p>من <strong>الإعدادات ← مسح جميع البيانات</strong>، أو بحذف التطبيق من الجهاز. ولأنه لا توجد نسخة في أي مكان آخر، يُحذف بذلك كل شيء.</p>
 <h2>الأطفال</h2>
-<p>باسوردى مش بيجمع بيانات من أي حد، والأطفال من ضمنهم.</p>
+<p>لا يجمع باسوردى بيانات من أي شخص، بمن في ذلك الأطفال.</p>
 <h2>التغييرات</h2>
-<p>لو السياسة دي اتغيّرت، النسخة الجديدة هتتنشر على نفس العنوان ده بتاريخ جديد.</p>
+<p>إذا تغيّرت هذه السياسة، تُنشر النسخة الجديدة على العنوان نفسه بتاريخ جديد.</p>
 <h2>التواصل</h2>
 <p><a href="mailto:fouad.apps.support@gmail.com?subject=Passwordy">fouad.apps.support@gmail.com</a></p>
 </section>

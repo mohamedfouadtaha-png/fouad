@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>…</title>
+<script>
+  // Opens a byenah.com page in the visitor's phone language.
+  // Usage: .../go/?id=28353   ->   https://byenah.com/<phone-language>/content/28353
+
+  // Languages the site has. Add a code here once you've confirmed that
+  // https://byenah.com/<code>/content/28353 opens on the site.
+  var SUPPORTED = ["ar", "en"];
+  var FALLBACK = "en";
+  var DEFAULT_ID = "28353";
+
+  var params = new URLSearchParams(location.search);
+  var id = (params.get("id") || DEFAULT_ID).replace(/[^0-9]/g, "") || DEFAULT_ID;
+
+  // Phone languages in order of preference, e.g. ["fr-FR", "ar-EG", "en-US"]
+  var wanted = navigator.languages && navigator.languages.length
+    ? navigator.languages : [navigator.language || FALLBACK];
+
+  var lang = FALLBACK;
+  for (var i = 0; i < wanted.length; i++) {
+    var code = String(wanted[i]).toLowerCase().split("-")[0];
+    if (SUPPORTED.indexOf(code) !== -1) { lang = code; break; }
+  }
+  var forced = (params.get("lang") || "").toLowerCase();
+  if (SUPPORTED.indexOf(forced) !== -1) lang = forced;
+
+  location.replace("https://byenah.com/" + lang + "/content/" + id);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://byenah.com/en/content/28353"></noscript>
+</head>
+<body></body>
+</html>

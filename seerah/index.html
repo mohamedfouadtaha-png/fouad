@@ -4,133 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>السيرة النبوية</title>
-<meta name="description" content="السيرة النبوية المبسطة: شجرة نسب النبي ﷺ وأهله، أمهات المؤمنين، الصحابة، الغزوات، وما لا يسع المسلم جهله.">
+<meta name="description" content="أصبح «السيرة النبوية» جزءًا من تطبيق «مصحف المدينة للقراءة».">
 <meta name="theme-color" content="#0d4a3a">
-<link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="السيرة النبوية">
-<link rel="stylesheet" href="styles.css">
+<style>
+:root { --bg:#f6f1e6; --card:#fffdf8; --text:#1f2a26; --muted:#6b746f; --brand:#16705a; --gold:#b8892b; --line:#d9cfb9; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0e1513; --card:#16201d; --text:#e9ece6; --muted:#9aa6a0; --brand:#3fb08d; --gold:#d8ac52; --line:#2d3b36; } }
+* { box-sizing: border-box; }
+body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px 16px;
+  background:var(--bg); color:var(--text); font:17px/1.9 -apple-system,system-ui,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif; text-align:center; }
+main { max-width:520px; width:100%; background:var(--card); border:1px solid var(--line); border-radius:24px; padding:32px 24px; box-shadow:0 8px 28px rgba(40,30,10,.08); }
+img { width:88px; height:88px; border-radius:22px; }
+h1 { margin:14px 0 6px; font-size:26px; color:var(--brand); }
+.lead { font-size:19px; margin:0 0 14px; }
+.lead b { color:var(--gold); }
+p { margin:8px 0; color:var(--muted); }
+.soon { display:inline-block; margin:14px 0 6px; padding:8px 16px; border-radius:999px; background:var(--bg); border:1px solid var(--line); font-weight:700; color:var(--text); }
+.links { margin-top:20px; font-size:15px; }
+a { color:var(--brand); font-weight:700; }
+</style>
 </head>
 <body>
-<header class="topbar">
-  <div class="brand">
-    <img class="brand-mark" src="icons/icon-192.png" alt="" width="38" height="38">
-    <div>
-      <h1>السيرة النبوية</h1>
-      <p id="viewSub">شجرة النسب الشريف</p>
-    </div>
+<main>
+  <img src="icons/icon-192.png" alt="">
+  <h1>السيرة النبوية</h1>
+  <p class="lead">أصبحت «السيرة النبوية» جزءًا من تطبيق <b>«مصحف المدينة للقراءة»</b>.</p>
+  <p>شجرة النسب الشريف، وأحداث السيرة، والغزوات، والأعلام، كلها ستجدها داخل تطبيق المصحف.</p>
+  <span class="soon">يصدر قريبًا بإذن الله على <bdi>App Store</bdi> و<bdi>Google Play</bdi></span>
+  <div class="links">
+    <p>للتواصل: <a href="mailto:fouad.apps.support@gmail.com?subject=%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9">fouad.apps.support@gmail.com</a></p>
+    <p><a href="privacy/">سياسة الخصوصية</a></p>
   </div>
-  <div class="top-actions">
-    <button class="icon-btn" id="searchBtn" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
-    <button class="icon-btn" id="settingsBtn" aria-label="الإعدادات"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
-  </div>
-</header>
-
-<main id="main">
-  <!-- الشجرة -->
-  <section class="view active" id="view-tree" data-sub="شجرة النسب الشريف">
-    <div class="tree-toolbar">
-      <div class="seg" role="tablist">
-        <button class="seg-btn active" data-mode="circle">دائرية</button>
-        <button class="seg-btn" data-mode="tree">شجرة</button>
-        <button class="seg-btn" data-mode="list">قائمة</button>
-      </div>
-      <div class="tool-group">
-        <button class="tool wide" id="expandAll">فتح الكل</button>
-        <button class="tool wide" id="centerBtn">النبي ﷺ</button>
-      </div>
-    </div>
-    <div class="tree-wrap" id="treeWrap">
-      <div class="tree-zoom" id="treeZoom"></div>
-      <p class="tree-hint" id="treeHint">حرّك بإصبع، وكبّر وصغّر بإصبعين. اضغط على اسم لعرض نبذة عنه.</p>
-      <div class="zoom-ctl">
-        <button class="tool" id="zoomIn" aria-label="تكبير">+</button>
-        <button class="tool" id="zoomOut" aria-label="تصغير">−</button>
-        <button class="tool" id="zoomFit" aria-label="عرض الشجرة كاملة">⤢</button>
-      </div>
-    </div>
-    <details class="lineage card">
-      <summary class="lineage-head"><span class="ornament">۞</span> النسب الشريف <span class="muted">إلى عدنان · اضغط للعرض</span></summary>
-      <div class="lineage-chain" id="lineage"></div>
-    </details>
-    <div class="legend">
-      <span><i class="lg lg-p"></i>النبي ﷺ</span>
-      <span><i class="lg lg-m"></i>رجال</span>
-      <span><i class="lg lg-f"></i>نساء</span>
-      <span><i class="lg lg-g"></i>مجموعة</span>
-    </div>
-  </section>
-
-  <!-- السيرة -->
-  <section class="view" id="view-seerah" data-sub="أحداث السيرة بالترتيب">
-    <div class="chips scroll" id="periodChips"></div>
-    <div class="timeline" id="timeline"></div>
-  </section>
-
-  <!-- الغزوات -->
-  <section class="view" id="view-ghazawat" data-sub="الغزوات والمعارك">
-    <div class="stats-row">
-      <div class="stat"><b>27</b><span>غزوة غزاها ﷺ</span></div>
-      <div class="stat"><b>9</b><span>قاتل فيها بنفسه</span></div>
-      <div class="stat"><b>9هـ</b><span>آخرها تبوك</span></div>
-    </div>
-    <div id="ghazawatList" class="g-list"></div>
-  </section>
-
-  <!-- الأعلام -->
-  <section class="view" id="view-people" data-sub="أمهات المؤمنين والآل والصحابة">
-    <div class="chips scroll" id="peopleChips"></div>
-    <div class="people-grid" id="peopleGrid"></div>
-  </section>
-
-  <!-- المختصر -->
-  <section class="view" id="view-essentials" data-sub="ما لا يسع المسلم جهله">
-    <div class="today card" id="today"></div>
-    <div class="favs card" id="favs"></div>
-    <div class="quiz-cta card" id="quizCta">
-      <div>
-        <h2>اختبر معلوماتك</h2>
-        <p>10 أسئلة عشوائية عن السيرة</p>
-        <p class="muted small" id="bestScore"></p>
-      </div>
-      <button class="btn-gold" id="startQuiz">ابدأ</button>
-    </div>
-    <div class="quiz card hidden" id="quiz"></div>
-    <div class="essentials" id="essentials"></div>
-    <p class="source-note">المحتوى مختصر من كتب السيرة المعتمدة كـ«الرحيق المختوم» و«سيرة ابن هشام» و«زاد المعاد»، مع الاقتصار على المشهور. وما وقع فيه خلاف أُشير إليه.</p>
-  </section>
 </main>
-
-<nav class="bottomnav" id="nav">
-  <button class="nav-btn active" data-view="tree"><svg viewBox="0 0 24 24"><path d="M12 3v6M12 9 6 14M12 9l6 5M6 14v4M18 14v4M12 9v9"/><circle cx="12" cy="3" r="1.6"/><circle cx="6" cy="19" r="1.6"/><circle cx="12" cy="19" r="1.6"/><circle cx="18" cy="19" r="1.6"/></svg><span>الشجرة</span></button>
-  <button class="nav-btn" data-view="seerah"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg><span>السيرة</span></button>
-  <button class="nav-btn" data-view="ghazawat"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg><span>الغزوات</span></button>
-  <button class="nav-btn" data-view="people"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.6c2.6.2 4.4 2 4.9 4.9"/></svg><span>الأعلام</span></button>
-  <button class="nav-btn" data-view="essentials"><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.5 6 .8-4.4 4.2 1.1 6L12 16.7 6.7 19.5l1.1-6L3.4 9.3l6-.8z"/></svg><span>المختصر</span></button>
-</nav>
-
-<!-- لوحة التفاصيل -->
-<div class="sheet-backdrop" id="backdrop"></div>
-<aside class="sheet" id="sheet" aria-modal="true" role="dialog">
-  <div class="sheet-grab"></div>
-  <button class="sheet-close" id="sheetClose" aria-label="إغلاق">✕</button>
-  <button class="sheet-fav" id="sheetFav" aria-label="إضافة إلى المفضلة" aria-pressed="false">☆</button>
-  <div class="sheet-body" id="sheetBody"></div>
-</aside>
-
-<!-- البحث -->
-<div class="search-layer hidden" id="searchLayer">
-  <div class="search-bar">
-    <input id="searchInput" type="search" placeholder="ابحث عن شخص أو حدث أو غزوة…" autocomplete="off">
-    <button class="icon-btn" id="searchClose" aria-label="إغلاق البحث">✕</button>
-  </div>
-  <div class="search-results" id="searchResults"></div>
-</div>
-
-<script src="data-people.js"></script>
-<script src="data-seerah.js"></script>
-<script src="app.js"></script>
+<script>
+// إزالة النسخة القديمة المحفوظة من البرنامج على أجهزة الزوار (Service Worker والكاش)
+if ("serviceWorker" in navigator) navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => r.unregister())).catch(() => {});
+if (window.caches) caches.keys().then(ks => ks.filter(k => k.startsWith("seerah-")).forEach(k => caches.delete(k))).catch(() => {});
+</script>
 </body>
 </html>

@@ -1,14 +1,13 @@
 import { Composition } from "remotion";
-import { Hello } from "./Hello";
+import { DURATION, Passwordy } from "./Passwordy";
 
 export const Root = () => (
   <Composition
-    id="Hello"
-    component={Hello}
-    durationInFrames={90}
+    id="Passwordy"
+    component={Passwordy}
+    durationInFrames={DURATION}
     fps={30}
     width={1080}
     height={1920}
-    defaultProps={{ text: "أهلاً بيك في Remotion" }}
   />
 );
